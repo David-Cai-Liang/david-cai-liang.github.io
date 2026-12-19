@@ -29,6 +29,87 @@
     </nav>
     <h2 style='text-align: center'> Major Projects </h2>
     <div class="split-container">
+      <!-- Recent Projects -->
+      <div class="split-up">
+        <div class="split-left">
+          <h4> Recent (2026) </h4>
+          <ol>
+            <li>Raytheon Autonomous Vehicle Competition (Oct 2026 - Present)
+              <ul>
+                <li>Lead software developer for a 6-person team building an autonomous rover that finds and retrieves foam dice in unexplored terrain</li>
+                <li>Wrote vision/tracking software so the rover can follow a die within a 60-degree, 5-meter cone</li>
+                <li>Contributed to the requirements matrix and project timeline</li>
+              </ul>
+            </li>
+            <li>Reinforcement Learning: miniSAR Q-learning Agents
+              <ul>
+                <li>Built in Python with PyTorch</li>
+                <li>Neural-network Q-learning agents in an environment with randomized victim and hazard locations</li>
+                <li>Compared against Q-learning with linear approximation and manually identified features</li>
+              </ul>
+            </li>
+          
+            <li>Gaussian Splat Reconstruction of Lehigh Campus (Jul - Aug 2026)
+              <ul>
+                <li>Captured a woods and basketball court on campus, shortly before demolition, using only a phone</li>
+                <li>Ran Structure-from-Motion in Colmap and trained a 3D Gaussian Splat in Brush</li>
+                <li>Automated the Colmap-to-Brush reconstruction pipeline with scripts</li>
+                <li>Explored the preserved environment in VR; next step is bringing it into Unreal Engine</li>
+                <li><a href="https://explore.arrival.space/space/86260536_9541" target="_blank" rel="noopener" class="contrast-links">Explore the splat in your browser (Arrival Space)</a></li>
+              </ul>
+            </li>
+            <li>Autonomous Blimp Machine Vision (ESP32-S3)
+              <ul>
+                <li>Built in C++ for a Xiao ESP32-S3: custom scanline flood-fill in the illumination-resistant LAB color space</li>
+                <li>Optimized memory access to reduce PSRAM calls, raising average frame rate from 15 to 25 FPS</li>
+                <li><a href="https://github.com/David-Cai-Liang/ESP-FLY-BLIMP-WITH-CAM" target="_blank" rel="noopener" class="contrast-links">https://github.com/David-Cai-Liang/ESP-FLY-BLIMP-WITH-CAM</a></li>
+              </ul>
+            </li></ol>
+        </div>
+        <div class="split-right">
+          <iframe
+            src="https://explore.arrival.space/space/86260536_9541"
+            width="100%"
+            height="400"
+            style="border: none; margin-top: 50px;"
+            allow="fullscreen; xr-spatial-tracking; accelerometer; gyroscope"
+            allowfullscreen
+            loading="lazy"
+            title="Gaussian splat of a Lehigh campus site, explorable in 3D">
+          </iframe>
+        </div>
+      </div>
+
+      <!-- Second Row (Split-Down) -->
+      <div class="split-down">
+        <div class="split-left">
+
+          <h4> College </h4>
+
+          <ol>
+            <li>Bridge Simulator
+              <ul>
+                <li>Built Using Python</li>
+                <li>Utilizes multiple libraries: json, pandas, matplotlib, datetime, numpy, seaborn, scipy, and os</li>
+                <li>Terminal-based interface with input validation; built with a team of four using Git and GitHub</li>
+                <li>Analyzes and visualizes bridge strain, displacement, and vibration data in various manners</li>
+                <li>Utilizes linear regressions and statistical tools to model normal bridge behavior and find abnormalities in behavior</li>
+              </ul>
+            </li>
+            <li>Smart Home System
+              <ul>
+                <li>Built using C & C#</li>
+                <li>Utilizes multiple sensors to trigger dynamic reactions via a buzzer and LEDs</li>
+              </ul>
+            </li>
+          </ol>
+
+        </div>
+        <div class="split-right">
+          <img src="bridge.png" alt="Bridge Simulator Startup Screen" class="image">
+        </div>
+      </div>
+
       <!-- First Row (Split-Up) -->
       <div class="split-up">
         <div class="split-left">
@@ -58,40 +139,11 @@
           <img src="circuitsim.png" alt="Screenshot of Circuit Simulator Java Application" class="image">
         </div>
       </div>
-
-      <!-- Second Row (Split-Down) -->
-      <div class="split-down">
-        <div class="split-left">
-
-          <h4> College </h4>
-
-          <ol>
-            <li>Bridge Simulator
-              <ul>
-                <li>Built Using Python</li>
-                <li>Utilizes multiple libraries: json, pandas, matplotlib, datetime, numpy, seaborn, scipy, and os</li>
-                <li>Analyzes and visualizes bridge strain, displacement, and vibration data in various manners</li>
-                <li>Utilizes linear regressions and statistical tools to model normal bridge behavior and find abnormalities in behavior</li>
-              </ul>
-            </li>
-            <li>Smart Home System
-              <ul>
-                <li>Built using C & C#</li>
-                <li>Utilizes multiple sensors to trigger dynamic reactions via a buzzer and LEDs</li>
-              </ul>
-            </li>
-          </ol>
-
-        </div>
-        <div class="split-right">
-          <img src="bridge.png" alt="Bridge Simulator Startup Screen" class="image">
-        </div>
-      </div>
     </div>
 
     <div class="contact-info">
       <h2 >Contact Information</h2>
-      <p>Feel free to reach out to us via email:</p>
+      <p>Feel free to reach out via email:</p>
       <ul>
         <li><strong>LinkedIn: </strong><a href="https://www.linkedin.com/in/david-cai-liang-69783926b" class="contrast-links"> https://www.linkedin.com/in/david-cai-liang-69783926b/</a></li>
         <li><strong>Email: </strong><a href="javascript:openEmail()" class="contrast-links">dac828@lehigh.edu</a> </li>
